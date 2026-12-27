@@ -1,10 +1,9 @@
 <p align="center">
-  <a href="https://sixty-second-news.vercel.app/"><img src="https://raw.githubusercontent.com/ishaan-kumar0/sixty-second-news/main/public/logo-dark.png#gh-dark-mode-only" alt="Sixty Second News" width="460"></a>
-  <a href="https://sixty-second-news.vercel.app/"><img src="https://raw.githubusercontent.com/ishaan-kumar0/sixty-second-news/main/public/logo-light.png#gh-light-mode-only" alt="Sixty Second News" width="460"></a>
+  <a href="https://sixty-second-news.vercel.app/"><img src="https://raw.githubusercontent.com/ishaan-kumar0/sixty-second-news/main/public/logo-dark.png" alt="Sixty Second News" width="460"></a>
 </p>
 
 <p align="center">
-  <a href="https://sixty-second-news.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-Open-2F80ED?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="https://sixty-second-news.vercel.app/">Open Live Demo</a>
 </p>
 
 <p align="center">
@@ -13,7 +12,7 @@
   <img alt="Tailwind CSS v4" src="https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?logo=tailwind-css&amp;logoColor=white">
   <img alt="Supabase Database" src="https://img.shields.io/badge/Supabase-Database-3ECF8E?logo=supabase&amp;logoColor=white">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&amp;logoColor=white">
-  <a href="https://ai.google.dev/gemini-api"><img alt="Gemini AI" src="https://img.shields.io/badge/Gemini_AI-Flash-8E75B2?style=flat-square"></a>
+  <a href="https://ai.google.dev/gemini-api">Gemini AI</a>
   <a href="https://vercel.com/"><img alt="Deployed on Vercel" src="https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&amp;logoColor=white"></a>
 </p>
 
