@@ -1,16 +1,13 @@
-<div align="center">
-  <a href="https://sixty-second-news.vercel.app/">
-    <img src="https://github.com/ishaan-kumar0/sixty-second-news/raw/refs/heads/main/public/logo-dark.png#gh-dark-mode-only" alt="Sixty Second News Banner" width="75%">
-    <img src="https://github.com/ishaan-kumar0/sixty-second-news/raw/refs/heads/main/public/logo-light.png#gh-light-mode-only" alt="Sixty Second News Banner" width="75%">
-  </a>
+<p align="center">
+  <a href="https://sixty-second-news.vercel.app/"><img src="https://github.com/ishaan-kumar0/sixty-second-news/blob/main/public/logo-dark.png?raw=true#gh-dark-mode-only" alt="Sixty Second News Banner" width="75%"></a>
+  <a href="https://sixty-second-news.vercel.app/"><img src="https://github.com/ishaan-kumar0/sixty-second-news/blob/main/public/logo-light.png?raw=true#gh-light-mode-only" alt="Sixty Second News Banner" width="75%"></a>
+</p>
 
-  <a href="https://sixty-second-news.vercel.app/">
-  <img src="https://img.shields.io/badge/Live%20Demo-Open-2F80ED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
-  </a>
+<p align="center">
+  <a href="https://sixty-second-news.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Open-2F80ED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"></a>
+</p>
 
-  <br>
-  <br>
-
+<p align="center">
   <img src="https://img.shields.io/badge/Next.js-16.2-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
@@ -18,7 +15,7 @@
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Gemini_AI-3.1_Flash-8E75B2?style=flat-square" alt="Gemini">
   <img src="https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white" alt="Vercel">
-</div>
+</p>
 
 <br>
 
