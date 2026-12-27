@@ -1,20 +1,20 @@
 <p align="center">
-  <a href="https://sixty-second-news.vercel.app/"><img src="https://github.com/ishaan-kumar0/sixty-second-news/blob/main/public/logo-dark.png?raw=true#gh-dark-mode-only" alt="Sixty Second News Banner" width="75%"></a>
-  <a href="https://sixty-second-news.vercel.app/"><img src="https://github.com/ishaan-kumar0/sixty-second-news/blob/main/public/logo-light.png?raw=true#gh-light-mode-only" alt="Sixty Second News Banner" width="75%"></a>
+  <a href="https://sixty-second-news.vercel.app/"><img src="https://raw.githubusercontent.com/ishaan-kumar0/sixty-second-news/main/public/logo-dark.png#gh-dark-mode-only" alt="Sixty Second News" width="460"></a>
+  <a href="https://sixty-second-news.vercel.app/"><img src="https://raw.githubusercontent.com/ishaan-kumar0/sixty-second-news/main/public/logo-light.png#gh-light-mode-only" alt="Sixty Second News" width="460"></a>
 </p>
 
 <p align="center">
-  <a href="https://sixty-second-news.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Open-2F80ED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"></a>
+  <a href="https://sixty-second-news.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-Open-2F80ED?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16.2-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Supabase-Database-3ECF8E?logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Gemini_AI-3.1_Flash-8E75B2?style=flat-square" alt="Gemini">
-  <img src="https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white" alt="Vercel">
+  <a href="https://nextjs.org/"><img alt="Next.js 16.2" src="https://img.shields.io/badge/Next.js-16.2-000000?style=flat-square&amp;logo=next.js&amp;logoColor=white"></a>
+  <img alt="TypeScript 5.x" src="https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&amp;logoColor=white">
+  <img alt="Tailwind CSS v4" src="https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?logo=tailwind-css&amp;logoColor=white">
+  <img alt="Supabase Database" src="https://img.shields.io/badge/Supabase-Database-3ECF8E?logo=supabase&amp;logoColor=white">
+  <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&amp;logoColor=white">
+  <a href="https://ai.google.dev/gemini-api"><img alt="Gemini AI" src="https://img.shields.io/badge/Gemini_AI-Flash-8E75B2?style=flat-square"></a>
+  <a href="https://vercel.com/"><img alt="Deployed on Vercel" src="https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&amp;logoColor=white"></a>
 </p>
 
 <br>
